@@ -119,7 +119,7 @@ def create_sample_data():
     time_windows = pd.date_range(
         start='2024-10-29 12:00',
         end='2024-10-31 18:00',
-        freq='6H'
+        freq='6h'
     )
 
     np.random.seed(42)
